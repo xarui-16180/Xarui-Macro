@@ -1,0 +1,7 @@
+# Ignore everything by default
+*
+
+# Do not ignore these specific files
+!README.md
+!XaruiMacro.exe
+!.gitignore
